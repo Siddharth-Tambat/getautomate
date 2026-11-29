@@ -22,7 +22,9 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-x: clip; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; background: var(--bg); color: var(--text); overflow-x: clip;
+  margin: 0; background: var(--bg);
+  background-color: color-mix(in srgb, var(--surface) 50%, var(--bg));
+  color: var(--text); overflow-x: clip;
   font: 16px/1.55 Roboto, "Google Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 a { color: var(--blue-text); }
@@ -340,7 +342,7 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* Material state layers keep shared controls within the fixed brand system. */
-body{background:var(--md-sys-color-surface);color:var(--md-sys-color-on-surface)}
+body{color:var(--md-sys-color-on-surface)}
 .btn.pri{background:var(--md-sys-color-primary);color:var(--md-sys-color-on-primary)}
 .btn.pri:hover{filter:none;background:color-mix(in srgb,var(--text) 8%,var(--md-sys-color-primary))}
 .btn.pri:active{background:color-mix(in srgb,var(--text) 12%,var(--md-sys-color-primary))}
