@@ -23,7 +23,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=ac8067b641f2">
+<link rel="stylesheet" href="style.css?v=4f3b31ed70ce">
 <link rel="stylesheet" href="video.css?v=45ad3bd97afd">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getautomate.in/"},{"@type":"ListItem","position":2,"name":"How it works","item":"https://getautomate.in/how-it-works.html"}]}
@@ -72,7 +72,147 @@
 <div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/payment-notification.webp" type="image/webp"><img src="img/payment-notification.jpg" alt="A notification: ₹1,500 at Fictional Fuels, with Log as fuel" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fuel-form.webp" type="image/webp"><img src="img/fuel-form.jpg" alt="The fill-up form, filled in from the payment" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/to-review.webp" type="image/webp"><img src="img/to-review.jpg" alt="To review: a ₹1,500 fuel payment waiting, with Log as fuel" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
 <h2 id="mileage"><span class="badge" style="--tone:var(--green)"><svg class="ico" aria-hidden="true"><use href="#speed"/></svg></span>Mileage you can trust</h2>
-<p>You enter the mileage you really get, for the city and the highway, not the brochure figure. AutoMate splits each trip into city and highway driving from its GPS speeds and prices it at your two figures. Home → Mileage shows km/L over time from that mix, and its ⓘ works the number out with that period's own kilometres. Fill-ups never change your figures; you change them in Settings → Mileage.</p>
+<p>You enter the mileage you really get, for the city and the highway, not the brochure figure. AutoMate splits each trip into city and highway driving from its GPS speeds and scales fuel estimates for your exact vehicle type and fuel. Fill-ups never overwrite your figures; you can change them anytime in Settings → Mileage.</p>
+
+<div class="mileage-guide" data-mileage-guide>
+  <div class="mg-part-head">
+    <span class="mg-part-pill">Part 1</span>
+    <h3>How trips split into City and Highway</h3>
+  </div>
+  <div class="mg-box">
+    <div class="mg-chips" role="group" aria-label="Vehicle type for City vs. Highway thresholds">
+      <button type="button" class="mg-chip active" data-split="car" aria-pressed="true">Car</button>
+      <button type="button" class="mg-chip" data-split="two" aria-pressed="false">Bike &amp; Scooter</button>
+    </div>
+    <div class="mg-zone-bar" aria-hidden="true">
+      <span style="background:var(--border)"></span>
+      <span style="background:var(--amber)"></span>
+      <span style="background:var(--blue)"></span>
+    </div>
+    <div class="mg-zone-grid">
+      <div class="mg-zone-card">
+        <b>Idle &amp; crawl</b>
+        <p>&lt; 2.5 km/h standing still.<br>2.5–22 km/h creeping in traffic (counted as City).</p>
+      </div>
+      <div class="mg-zone-card">
+        <b style="color:var(--amber)">City (<span data-mg="city-range">2.5–60</span> km/h)</b>
+        <p>Urban driving plus brief sprints shorter than 45 seconds.</p>
+      </div>
+      <div class="mg-zone-card">
+        <b style="color:var(--blue-text)">Highway (<span data-mg="hwy-min">60+</span> km/h)</b>
+        <p><span data-mg="hwy-min">60+</span> km/h AND <span data-mg="sustain-min">52+</span> km/h steady over 45 seconds.</p>
+      </div>
+    </div>
+    <div class="mg-tile">
+      <div class="mg-meta" style="margin-bottom:8px">
+        <strong>How GPS speed over time becomes City, Idle &amp; Highway</strong>
+        <span data-mg="spike-note">Spikes &gt;220 km/h &amp; gaps &gt;5 min ignored</span>
+      </div>
+      <svg class="mg-svg" viewBox="0 0 360 96" role="img" aria-label="Speed over time showing a 25-second flyover staying City, a traffic jam counting as Idle, and a 45-second open cruise turning Highway">
+        <line x1="8" y1="38" x2="352" y2="38" stroke="#3B82F6" stroke-dasharray="4 4" stroke-opacity="0.7" stroke-width="1.2"/>
+        <text x="162" y="32" text-anchor="middle" fill="#93C5FD" font-size="8.5" font-weight="700" data-mg="svg-threshold">60+ km/h · 45s+ = Highway</text>
+        <line x1="8" y1="76" x2="352" y2="76" stroke="#374151" stroke-width="1"/>
+        <path d="M 10 60 L 38 56 L 56 30 L 74 58 L 106 60 L 116 74 L 172 74 L 184 56 L 222 52 L 246 24 L 330 22 L 350 58" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linejoin="round"/>
+        <rect x="10" y="81" width="99" height="7" rx="3.5" fill="#F59E0B"/>
+        <rect x="112" y="81" width="64" height="7" rx="3.5" fill="#6B7280"/>
+        <rect x="179" y="81" width="60" height="7" rx="3.5" fill="#F59E0B"/>
+        <rect x="242" y="81" width="90" height="7" rx="3.5" fill="#3B82F6"/>
+        <rect x="335" y="81" width="17" height="7" rx="3.5" fill="#F59E0B"/>
+        <circle cx="56" cy="30" r="3.5" fill="#F59E0B"/>
+        <text x="56" y="18" text-anchor="middle" fill="#F59E0B" font-size="8.5" font-weight="700">25s flyover → City</text>
+        <text x="144" y="65" text-anchor="middle" fill="#9CA3AF" font-size="8.5" font-weight="700">Jam (Idle)</text>
+        <text x="288" y="14" text-anchor="middle" fill="#93C5FD" font-size="8.5" font-weight="700">45s+ cruise → Highway</text>
+      </svg>
+      <p style="margin:8px 0 0;font-size:13px;color:var(--soft)" data-mg="split-caption">A brief 25 s flyover sprint hits 62 km/h, but the 45 s rolling window stays below 52 km/h — so it stays City. Any distance added by hand or without GPS speed also counts as City.</p>
+    </div>
+  </div>
+
+  <div class="mg-part-head">
+    <span class="mg-part-pill green">Part 2</span>
+    <h3>How mileage works for your vehicle &amp; fuel</h3>
+  </div>
+  <div class="mg-box">
+    <div class="mg-chips" role="group" aria-label="Vehicle and fuel presets">
+      <button type="button" class="mg-chip active" data-preset="petrol_car" aria-pressed="true">Petrol Car</button>
+      <button type="button" class="mg-chip" data-preset="diesel_car" aria-pressed="false">Diesel Car</button>
+      <button type="button" class="mg-chip" data-preset="cng_car" aria-pressed="false">CNG Car</button>
+      <button type="button" class="mg-chip" data-preset="hybrid_car" aria-pressed="false">Hybrid Car</button>
+      <button type="button" class="mg-chip" data-preset="ev_car" aria-pressed="false">Electric Car</button>
+      <button type="button" class="mg-chip" data-preset="petrol_2w" aria-pressed="false">Petrol Bike / Scooter</button>
+      <button type="button" class="mg-chip" data-preset="ev_2w" aria-pressed="false">Electric Scooter</button>
+    </div>
+    <div class="mg-meta">
+      <span>Example set figures: <strong data-mg="example">14 city · 19 hwy km/L</strong></span>
+      <span>Fill-ups never overwrite your figures</span>
+    </div>
+    <div class="mg-tile">
+      <div class="mg-meta" style="margin-bottom:6px">
+        <span style="font-weight:700;color:var(--green)">Higher mileage</span>
+        <span data-mg="curve-label">Petrol Car · km/L</span>
+      </div>
+      <svg class="mg-svg" viewBox="0 0 320 96" role="img" aria-label="Speed versus mileage curve adapted to the selected vehicle and fuel">
+        <defs>
+          <linearGradient id="siteSpeedGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#22C55E" stop-opacity="0.30"/>
+            <stop offset="100%" stop-color="#22C55E" stop-opacity="0.0"/>
+          </linearGradient>
+        </defs>
+        <line x1="10" y1="20" x2="310" y2="20" stroke="#374151" stroke-width="1"/>
+        <line x1="10" y1="53" x2="310" y2="53" stroke="#374151" stroke-width="1"/>
+        <line x1="10" y1="86" x2="310" y2="86" stroke="#374151" stroke-width="1"/>
+        <path data-mg="curve-fill" d="M 15 76 C 44 58, 82 42, 128 38 C 172 32, 204 18, 240 18 C 268 18, 288 38, 308 62 L 308 86 L 15 86 Z" fill="url(#siteSpeedGrad)"/>
+        <path data-mg="curve-line" d="M 15 76 C 44 58, 82 42, 128 38 C 172 32, 204 18, 240 18 C 268 18, 288 38, 308 62" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+        <circle data-mg="dot-0" cx="35" cy="65" r="5" fill="#1E222B" stroke="#CBD5E1" stroke-width="2.5"/>
+        <circle data-mg="dot-1" cx="108" cy="39" r="5" fill="#1E222B" stroke="#F59E0B" stroke-width="2.5"/>
+        <circle data-mg="dot-2" cx="224" cy="19" r="5" fill="#1E222B" stroke="#3B82F6" stroke-width="2.5"/>
+        <circle data-mg="dot-3" cx="292" cy="49" r="5" fill="#1E222B" stroke="#9CA3AF" stroke-width="2.5"/>
+      </svg>
+      <div class="mg-speed-grid">
+        <div class="mg-sz"><div class="mg-sz-bar" style="background:var(--soft)"></div><b>Crawl</b><span>2.5–22</span></div>
+        <div class="mg-sz"><div class="mg-sz-bar" style="background:var(--amber)"></div><b>City</b><span data-mg="sz-city">22–60</span></div>
+        <div class="mg-sz"><div class="mg-sz-bar" style="background:var(--blue)"></div><b>Highway</b><span data-mg="sz-hwy">60–90</span></div>
+        <div class="mg-sz"><div class="mg-sz-bar" style="background:var(--muted)"></div><b>Fast</b><span data-mg="sz-fast">90+</span></div>
+      </div>
+    </div>
+    <div class="mg-facts">
+      <div class="mg-fact">
+        <div class="mg-fact-head"><span class="mg-tag" style="background:color-mix(in srgb,var(--amber) 20%,transparent);color:var(--amber)">Traffic</span>Crawl &amp; stop-go</div>
+        <p data-mg="fact-traffic">Creeping (&lt;22 km/h) adds up to +20% at 10 km/h; sharp city stop-and-go adds up to +35% on top.</p>
+      </div>
+      <div class="mg-fact">
+        <div class="mg-fact-head"><span class="mg-tag" style="background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--blue-text)">Jams</span>Idle waiting</div>
+        <p data-mg="fact-idle">Signals and jams lasting 25 s–8 min add idle &amp; AC burn (~0.6–1.1 L/h). Brief &lt;25 s stops don't double-bill.</p>
+      </div>
+      <div class="mg-fact">
+        <div class="mg-fact-head"><span class="mg-tag" style="background:color-mix(in srgb,var(--green) 20%,transparent);color:var(--green)">Physics</span>Drag &amp; warm-up</div>
+        <p data-mg="fact-extra">Wind drag rises smoothly above 90 km/h (for example, 120 km/h uses ~18% more fuel than 90 km/h).</p>
+      </div>
+    </div>
+    <div class="mg-formula">Fuel = (cityFuelKm ÷ cityMileage) + (highwayFuelKm ÷ highwayMileage) + (idleHours × idleBurnPerHour)</div>
+  </div>
+
+  <div class="faq" style="margin-top:14px">
+    <details>
+      <summary>Full numbers, thresholds &amp; fuel-type table</summary>
+      <p style="font-size:14px;margin-bottom:8px">Physical <code>cityKm</code> and <code>highwayKm</code> always add up to your trip's distance. Fuel-equivalent distances blend smoothly with a cosine curve between 42 km/h and 65 km/h (55 km/h on two-wheelers, capped at 35% highway weight on brief bursts), apply city-only stop-and-go acceleration (PKE above 0.32 m/s², min 200 m city), and adjust for crawl, wind drag, idle jams (25 s–8 min full credit, 8–15 min active GPS capped at 8 min, &gt;15 min or silent gaps &gt;3 min treated as engine off), and CNG cold starts.</p>
+      <div class="mg-tbl-wrap">
+        <table class="perm">
+          <thead><tr><th>Vehicle / Fuel</th><th>Highway split</th><th>Crawl @10</th><th>PKE slope</th><th>Aero drag</th><th>Idle burn</th></tr></thead>
+          <tbody>
+            <tr><td>Petrol Car</td><td>≥60 &amp; ≥52 km/h (45s)</td><td>+20%</td><td>0.55</td><td>90+ km/h (0.18)</td><td>0.55–1.15 L/h</td></tr>
+            <tr><td>Diesel Car</td><td>≥60 &amp; ≥52 km/h (45s)</td><td>+16%</td><td>0.45</td><td>90+ km/h (0.18)</td><td>0.38–0.85 L/h</td></tr>
+            <tr><td>CNG Car</td><td>≥60 &amp; ≥52 km/h (45s)</td><td>+20%</td><td>0.55</td><td>90+ km/h (0.18)</td><td>0.22–0.45 kg/h (+0.5 km petrol warm-up)</td></tr>
+            <tr><td>Petrol / Plug-in Hybrid</td><td>≥60 &amp; ≥52 km/h (45s)</td><td>+8% / +6%</td><td>0.20 / 0.15</td><td>90+ km/h (0.18)</td><td>0.15–0.28 / 0.08 L/h</td></tr>
+            <tr><td>Electric Car</td><td>≥60 &amp; ≥52 km/h (45s)</td><td>+16% (AC)</td><td>0.15</td><td>78+ km/h (0.30)</td><td>0.9 kWh/h (cabin AC)</td></tr>
+            <tr><td>Petrol Bike / Scooter</td><td>≥50 &amp; ≥48 km/h (45s)</td><td>+14%</td><td>0.45</td><td>75+ km/h (0.18)</td><td>0.15–0.30 L/h</td></tr>
+            <tr><td>Electric Scooter</td><td>≥50 &amp; ≥48 km/h (45s)</td><td>+8%</td><td>0.25</td><td>60+ km/h (0.25)</td><td>0.0 kWh/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+
 <div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/vehicle-mileage.webp" type="image/webp"><img src="img/vehicle-mileage.jpg" alt="Edit car: mileage 14 km/L in the city and 19 on the highway, used to price every trip" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/home.webp" type="image/webp"><img src="img/home.jpg" alt="Home: km this week, monthly spend, mileage, FASTag balance and the next service" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/mileage.webp" type="image/webp"><img src="img/mileage.jpg" alt="Mileage page: km/L over six months between your city and highway figures" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
 <h2 id="fastag"><span class="badge" style="--tone:var(--violet)"><svg class="ico" aria-hidden="true"><use href="#toll"/></svg></span>FASTag</h2>
@@ -95,7 +235,7 @@
   <p class="made">Made with <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg> in India <svg class="flag" viewBox="0 0 30 20" role="img" aria-label="Indian flag"><rect width="30" height="20" fill="#FFFFFF"/><rect width="30" height="6.67" fill="#FF671F"/><rect y="13.33" width="30" height="6.67" fill="#046A38"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#06038D" stroke-width=".7"/><circle cx="15" cy="10" r=".6" fill="#06038D"/></svg></p>
   <p class="legal">© 2026 AutoMate · App icon based on <a href="https://fontawesome.com">Font Awesome</a> (CC BY 4.0) · Feature icons: Material Icons (Apache 2.0) · Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </footer>
-<script src="site.js?v=33a6d933136e" defer></script>
+<script src="site.js?v=634c3668693a" defer></script>
 <script src="video.js?v=fd70b2db2d91" defer></script>
 </body>
 </html>
