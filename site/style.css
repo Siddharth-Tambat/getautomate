@@ -47,8 +47,8 @@ code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85em; 
 .btn.out { box-shadow: inset 0 0 0 1px var(--border); color: var(--blue-text); }
 .btn.out:hover { background: var(--surface); }
 
-.logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; color: var(--text); }
-.logo img { width: 32px; height: 32px; display: block; }
+.logo { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; font-size: 19px; text-decoration: none; color: var(--text); }
+.logo img { width: 40px; height: 40px; display: block; }
 
 /* Google Play: not live yet, so this is a label, not a link. */
 .play { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 18px 8px 16px; border-radius: 14px; background: #000; box-shadow: inset 0 0 0 1px var(--border); color: var(--text); }
@@ -416,7 +416,7 @@ body{color:var(--md-sys-color-on-surface)}
 #get .beta-cta{min-height:56px;font-size:15px}
 #get .beta-cta img{width:26px;height:26px}
 @media(prefers-reduced-motion:reduce){.btn.beta-cta{transition:none}}
-@media(max-width:700px){.nav{gap:10px}.nav .links{gap:8px}.nav .logo{flex-shrink:0}.nav .links .beta-cta{padding:0 12px;gap:7px;font-size:13px}}
+@media(max-width:700px){.nav{gap:10px}.nav .links{gap:8px}.nav .logo{flex-shrink:0;font-size:18px;gap:9px}.nav .logo img{width:36px;height:36px}.nav .links .beta-cta{padding:0 12px;gap:7px;font-size:13px}}
 
 /* Option A: privacy-first trust strip and Built for India highlights. */
 .trust-bar{max-width:1200px;margin:0 auto;padding:24px var(--margin) 0}
