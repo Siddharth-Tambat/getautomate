@@ -1,33 +1,33 @@
 # AutoMate
 
-> AutoMate is a personal vehicle management app for car, bike and scooter owners in India. Manage fuel, expenses, garage records and service reminders without vehicle Bluetooth. Record trips manually using phone GPS, or automatically after setup with compatible vehicle Bluetooth. Supported fuel payment alerts are prepared for review; FASTag toll tracking is for cars only. No extra hardware or account is needed. Records stay on the phone; there are no AutoMate servers. In closed testing on Google Play (app ID `in.getautomate.app`), Android 12 or newer.
+> AutoMate (`in.getautomate.app`, v0.11.0) is a private, on-device vehicle management app for car, bike, and scooter owners in India — live on Google Play (`https://play.google.com/store/apps/details?id=in.getautomate.app`) for Android 12 or newer. No sign-up, no cloud account, zero ads, zero loan or insurance spam calls, and zero SMS permissions.
 
 Key facts:
 
-- Trips start and end automatically when the phone connects to and disconnects from the vehicle's Bluetooth (car stereo, hands-free kit or the scooter's own Bluetooth). GPS route, stops, replay, city and highway split, and trip cost. Trips can also be started by hand.
-- Fuel fill-ups, FASTag tolls and other vehicle payments are picked up from payment notifications (SMS, UPI, bank and FASTag apps, Gmail previews) on the phone. AutoMate has no SMS permission.
-- Also: mileage (km/L) for city and highway, expenses, garage log with bills, job cards and service reminders by date, and a `.automate` backup file to move to a new phone.
-- FASTag recharge opens a compatible UPI app for recipient and amount review. Balance updates from matched issuer alerts, not the payment handoff.
-- Saved places show visit patterns. Trip money received tracks contributions, repayments and reimbursements alongside trip cost. Garage bills, photos and PDFs stay on the phone.
-- FASTag features are for cars only; everything else works for bikes and scooters.
-- Pricing: Free includes 1 vehicle and the first 50 trips. Expenses, fuel, FASTag and Garage stay free for the included vehicle. Adding another vehicle requires Monthly or Lifetime; both paid plans include unlimited vehicles and trips. Trips after 50 are saved but locked until a plan is bought through Google Play: ₹69 a month, or ₹999 once for life (launch price ₹799 until 31 December 2026). No ads.
-- Privacy: no account, no analytics, no ads. Maps, addresses and some place lookups use Google services.
+- Trips: Start and end automatically via Classic Bluetooth or BLE for connected scooters (such as TVS SmartXonnect), or record manually via phone GPS on any bike, scooter, or car. Includes automatic short-stop merging (15 min live stitch / 45 min errand run merge) & full unmerge, City vs. Highway split, animated Trip Replay with toll pin drops, auto-tagging after 3 matching rides, shareable trip PNG cards, and GPS gap repair.
+- UPI & bank fuel alerts: Reads payment notifications strictly on-device from 14 allowlisted apps (Google Pay, PhonePe, Paytm, BHIM, CRED, HDFC Bank, ICICI Bank, YONO SBI, Axis Bank, Kotak, IDFC FIRST, Google Messages, Samsung Messages, and Gmail previews) — zero SMS permissions required. Features smart location matching for unknown UPI payees, one-tap fuel review, "Log fill-ups here by itself" pump rules, and automatic 7-day purge of unlogged raw alerts (configurable 1, 3, or 7 days).
+- FASTag (cars only): Automatic parsing across 21 Indian banks/issuers, automatic toll-to-trip linking and map pins, FASTag parking detection, customizable low-balance alerts (default ₹300), and 1-tap UPI recharge handoff across 16 NETC handles directly into the user's UPI app (AutoMate never handles payments itself).
+- Mileage: Pre-filled Indian E20 + AC-on City & Highway baselines (`VehicleMileageCatalog`), combined with physics-calibrated per-trip estimation (city/highway split, traffic crawl, stop-and-go acceleration, aerodynamic drag, idling) and informational tank-to-tank trends. Fill-ups never overwrite your City or Highway baseline figures.
+- Garage, Care & Compliance: Periodic/free/major service logs, 12 repair categories, Cover & Compliance (Insurance, PUC for ICE/CNG, Warranty, Roadside Assistance, AMC), 22 powertrain-aware wear parts (ICE, EV, CNG, scooter CVT, bike chains), ML Kit Document Scanner (up to 20 pages, PDF/JPEG), and date reminders (9 AM alerts a week and a day before) with optional target kilometres noted for reference.
+- Indian vehicle artwork: 303 Indian car, bike, and scooter models across 55 make lists, including 103 bespoke per-model car illustrations, 11 body silhouettes, and 11 live-recolorable paint swatches.
+- Pricing: Free includes 1 active vehicle and first 20 trips (trips 21+ keep recording safely and stay held until upgrade, never lost). Expenses, fuel, FASTag, Payment Alert auto-ingest, Garage & Care/Compliance, ML Kit bill scanner, Mileage charts, and AES-256-GCM password-encrypted `.automate` transfer backups stay free forever. Paid plans via Google Play Billing unlock unlimited vehicles and trips: Monthly ₹69/month, Annual ₹399/year (~₹33/mo · Save 52%), or Lifetime ₹799 launch offer (was ₹999). Upgrading unlocks all held trips permanently; if a subscription lapses, previously unlocked trips stay accessible forever.
+- Privacy: 100% on-device storage, no AutoMate servers, no ad SDKs, no developer analytics. Maps, addresses, routes, coordinate-only place lookups, ML Kit scanning, and Play Billing/updates use Google services.
 - Made in India. Contact: hello@getautomate.in
 
 ## Main pages
 
-- [Home](https://getautomate.in/): what AutoMate does, screenshots and how to get it
-- [How it works](https://getautomate.in/how-it-works.html): automatic trips, places and tags, fuel from payments, mileage, FASTag, garage, your data
-- [Setup guide](https://getautomate.in/setup.html): install, add a vehicle, turn on automatic trips and payment notifications
-- [Pricing](https://getautomate.in/pricing.html): Free, Monthly and Lifetime plans, comparison table and pricing questions
-- [FAQ](https://getautomate.in/faq.html): common questions about trips, fuel, privacy, bikes and moving phones
+- [Home](https://getautomate.in/): overview, interactive trip story, features, screenshots, comparison, pricing, and Google Play link
+- [Pricing](https://getautomate.in/pricing.html): Free, Monthly (₹69/mo), Annual (₹399/yr), and Lifetime (₹799 launch / ₹999 regular) plans and comparison table
+- [How it works](https://getautomate.in/how-it-works.html): BT/BLE trips, places and tags, 14-app UPI fuel alerts, E20+AC mileage physics, 21 FASTag issuers, Garage & Care, and on-device privacy
+- [Setup guide](https://getautomate.in/setup.html): Google Play install, 4-step welcome, vehicle setup, automatic trips, payment alerts, mileage baselines, reminders, and `.automate` transfer
+- [FAQ](https://getautomate.in/faq.html): answers on trips, fuel, FASTag, mileage, pricing, privacy, bikes/scooters, and moving phones
 
 ## Policies
 
-- [Privacy policy](https://getautomate.in/privacy.html): what the app stores, what goes to Google, payment notifications and permissions
-- [Delete your data](https://getautomate.in/delete-data.html): how to delete some or all data
+- [Privacy policy](https://getautomate.in/privacy.html): on-device storage, Google APIs, 14-app payment notifications, and permissions
+- [Delete your data](https://getautomate.in/delete-data.html): how to delete individual entries, vehicles, or all local data
 - [Terms of use](https://getautomate.in/terms.html)
 
 ## Optional
 
-- [Roadmap](https://getautomate.in/roadmap.html): planned iPhone support, all-vehicle totals, shared-car records, rough-road and crash detection, and trip reports; no dates
+- [Roadmap](https://getautomate.in/roadmap.html): planned iPhone (iOS), all-vehicles fleet view, multi-phone household sync, potholes/rough roads detection, crash/SOS alerts, and multi-trip PDF/CSV reimbursement reports

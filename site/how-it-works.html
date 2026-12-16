@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How AutoMate Works · Trips, Fuel, FASTag &amp; Garage (India)</title>
-<meta name="description" content="See how AutoMate tracks car, bike and scooter trips over GPS or Bluetooth, logs fuel from UPI and bank alerts without SMS permission, tracks FASTag tolls and ₹/km mileage, and stores service records on-device.">
+<title>How AutoMate Works – GPS Trips, UPI Fuel, FASTag &amp; Garage</title>
+<meta name="description" content="See how AutoMate logs Bluetooth &amp; BLE trips, parses 14 UPI/bank apps without SMS permission, tracks 21 FASTag issuers, E20+AC mileage &amp; Care reminders.">
 <meta name="theme-color" content="#0F111A">
 <meta name="color-scheme" content="dark">
-<meta property="og:title" content="How AutoMate Works · Trips, Fuel, FASTag &amp; Garage (India)">
-<meta property="og:description" content="See how AutoMate tracks car, bike and scooter trips over GPS or Bluetooth, logs fuel from UPI and bank alerts without SMS permission, tracks FASTag tolls and ₹/km mileage, and stores service records on-device.">
+<meta property="og:title" content="How AutoMate Works – GPS Trips, UPI Fuel, FASTag &amp; Garage">
+<meta property="og:description" content="See how AutoMate logs Bluetooth &amp; BLE trips, parses 14 UPI/bank apps without SMS permission, tracks 21 FASTag issuers, E20+AC mileage &amp; Care reminders.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://getautomate.in/how-it-works.html">
 <meta property="og:url" content="https://getautomate.in/how-it-works.html">
 <meta property="og:site_name" content="AutoMate">
 <meta property="og:locale" content="en_IN">
-<meta property="og:image" content="https://getautomate.in/img/og.jpg?v=9339975a6293">
+<meta property="og:image" content="https://getautomate.in/img/og.jpg?v=ea287cb13b12">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AutoMate: a mate for your auto. Trips and spending, tracked on your Android phone.">
+<meta property="og:image:alt" content="AutoMate: a mate for your auto. Trips, fuel, FASTag and service records on your Android phone.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How AutoMate Works – GPS Trips, UPI Fuel, FASTag &amp; Garage">
+<meta name="twitter:description" content="See how AutoMate logs Bluetooth &amp; BLE trips, parses 14 UPI/bank apps without SMS permission, tracks 21 FASTag issuers, E20+AC mileage &amp; Care reminders.">
+<meta name="twitter:image" content="https://getautomate.in/img/og.jpg?v=ea287cb13b12">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=4f3b31ed70ce">
+<link rel="stylesheet" href="style.css?v=b4ef8345a64d">
 <link rel="stylesheet" href="video.css?v=45ad3bd97afd">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getautomate.in/"},{"@type":"ListItem","position":2,"name":"How it works","item":"https://getautomate.in/how-it-works.html"}]}
@@ -36,43 +40,41 @@
   <a class="logo" href="./"><img src="img/logo.svg" alt="" width="32" height="32">AutoMate</a>
   <nav class="links" aria-label="Main">
     <a href="index.html#features">Features</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="setup.html">Setup</a><a href="pricing.html">Pricing</a><a href="roadmap.html">Roadmap</a><a href="faq.html">FAQ</a>
-    <a class="btn beta-cta" aria-label="Join the beta on Google Play" href="index.html#beta"><img src="img/google-play.svg" width="24" height="24" alt="" aria-hidden="true"><span>Join the beta</span></a>
+    <a class="btn beta-cta" aria-label="Get AutoMate on Google Play" href="https://play.google.com/store/apps/details?id=in.getautomate.app" target="_blank" rel="noopener"><img src="img/google-play.svg" width="24" height="24" alt="" aria-hidden="true"><span>Get AutoMate</span></a>
   </nav>
 </header>
 <main id="main" class="doc">
 <h1>How AutoMate works</h1>
-<p class="lead">Manage your car, bike or scooter in one Android app: trips, fuel, expenses and service records. Vehicle Bluetooth is only needed for automatic trip recording; you can manage expenses and servicing without it.</p>
+<p class="lead">Built for Indian cars, bikes, and scooters: automatic Bluetooth &amp; BLE trips, 14-app UPI/bank fuel alerts, 21 FASTag issuers, E20 + AC-on mileage physics, and Garage Care &amp; Compliance — stored 100% on your phone.</p>
 <div data-video-placement="how-intro"><p><a href="https://www.youtube.com/shorts/iyXuofIsjlo">Watch the 30-second overview on YouTube</a></p></div>
-<ul class="toc"><li><a href="#trips">Trips</a></li><li><a href="#places">Places and tags</a></li><li><a href="#fuel">Fuel from payments</a></li><li><a href="#mileage">Mileage</a></li><li><a href="#fastag">FASTag</a></li><li><a href="#garage">Garage</a></li><li><a href="#data">Your data</a></li></ul>
+<ul class="toc"><li><a href="#trips">Trips</a></li><li><a href="#places">Places &amp; tags</a></li><li><a href="#fuel">UPI fuel alerts</a></li><li><a href="#mileage">Mileage physics</a></li><li><a href="#fastag">FASTag</a></li><li><a href="#garage">Garage &amp; Care</a></li><li><a href="#data">Privacy &amp; backups</a></li></ul>
 
-<h2 id="trips"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#route"/></svg></span>Record trips manually or automatically</h2>
-<p>Your phone’s GPS records the route for your car, bike or scooter. Start and end trips yourself from the Trips tab, with no vehicle Bluetooth required. For automatic recording, choose your vehicle’s compatible Bluetooth in AutoMate—a car stereo or hands-free kit, or built-in bike or scooter Bluetooth—and complete the automatic-trip setup. Keep your phone with you on the journey.</p>
+<h2 id="trips"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#route"/></svg></span>Manual GPS, Classic Bluetooth &amp; BLE Scooter Trips</h2>
+<p>Your phone’s GPS records the route for your car, bike, or scooter — no OBD dongle or extra hardware required. Start and end trips manually from the Trips tab anytime, or pair your vehicle’s Bluetooth (car stereo, hands-free kit, or <b>BLE for connected scooters</b> like TVS SmartXonnect) so trips record automatically while you keep your phone with you.</p>
 <ul>
-  <li><b>Start:</b> your phone connects to the vehicle's Bluetooth; recording starts once you move, even with AutoMate closed.</li>
-  <li><b>End:</b> about 15 seconds after you've parked and the Bluetooth link is gone, or when you walk away. AutoMate remembers where you parked.</li>
-  <li><b>Short stops:</b> drive off within 15 minutes from the same spot, say after a fuel stop, and it's still one trip.</li>
-  <li><b>Scooters</b> whose Bluetooth doesn't stay connected are recognised by their signal instead.</li>
-  <li><b>On the trip page:</b> the route, city and highway split, speed, stops, a replay, and what the drive cost.</li>
+  <li><b>Start &amp; end:</b> Recording begins once you move after Bluetooth connects (even with AutoMate closed) and ends ~15 seconds after parking or when you walk away, saving your parking spot.</li>
+  <li><b>Short-stop merging &amp; unmerge:</b> Quick fuel or chai breaks within <b>15 minutes</b> stitch live into one trip, and errand runs within <b>45 minutes</b> can merge automatically — with full unmerge anytime if you prefer separate legs.</li>
+  <li><b>Trip details &amp; Replay:</b> View City vs. Highway distance split, speed profile, GPS gap repair across tunnels/dead zones, animated Trip Replay with toll pin drops, total trip cost, and shareable trip PNG cards.</li>
+  <li><b>20 free trips:</b> Your first 20 trips across your vehicle are free forever; from trip 21, new trips continue recording safely without losing data until you unlock Unlimited with Monthly, Annual, or Lifetime.</li>
 </ul>
 <div data-video-placement="how-trips"><p><a href="https://www.youtube.com/watch?v=UurknafBI-U">Watch the Trips guide on YouTube</a></p></div>
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/trip.webp" type="image/webp"><img src="img/trip.jpg" alt="Trip details with the route on the map" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/replay.webp" type="image/webp"><img src="img/replay.jpg" alt="Trip replay on the map" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/trip-cost.webp" type="image/webp"><img src="img/trip-cost.jpg" alt="Trip cost: fuel ₹331, FASTag ₹95 and parking ₹50, and the route split into city and highway" width="450" height="1000" loading="lazy"></picture></div></figure></div>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/trip.webp" type="image/webp"><img src="img/trip.jpg" alt="AutoMate Trip Details dark map and stats for Lonavala to Home" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/replay.webp" type="image/webp"><img src="img/replay.jpg" alt="AutoMate Trip Replay showing animated playback on the map" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/trip-cost.webp" type="image/webp"><img src="img/trip-cost.jpg" alt="AutoMate Trip Cost showing fuel ₹331, parking ₹50, and City vs. Highway split" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
-<h2 id="places"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#place"/></svg></span>Places and tags</h2>
-<p>Save places like Home and Office and trips are named after them (“Home → Office”); other ends get their area name. Tag trips (Office, Weekend, your own); once you've tagged a route the same way a few times, new trips on it tag themselves, marked ✨. Wrong? Remove it and tell AutoMate never to tag that route.</p>
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/places-shared.webp" type="image/webp"><img src="img/places-shared.jpg" alt="Places, Shared tab: a fuel station every vehicle uses, and Home, Office and Gym with their trip counts" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/place-vehicles.webp" type="image/webp"><img src="img/place-vehicles.jpg" alt="Editing a place: Sparkle Car Wash, used only by Blue Beast" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/trip-autotag.webp" type="image/webp"><img src="img/trip-autotag.jpg" alt="Trip details: Office → Home, with the Office tag added automatically" width="450" height="1000" loading="lazy"></picture></div></figure></div>
+<h2 id="places"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#place"/></svg></span>Places &amp; auto-tagging</h2>
+<p>Save places like Home and Office so trips read cleanly (“Home → Office”) instead of raw street coordinates. Tag drives with Office, Weekend, or your own tags — after <b>3 matching rides</b> on a route, AutoMate auto-tags future trips on that route (marked ✨). Remove a tag anytime to stop auto-tagging that corridor.</p>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/places-shared.webp" type="image/webp"><img src="img/places-shared.jpg" alt="AutoMate Places Shared tab showing saved fuel station, Home, Office, and Gym" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/place-vehicles.webp" type="image/webp"><img src="img/place-vehicles.jpg" alt="AutoMate saved place assignment for Blue Beast" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/trip-autotag.webp" type="image/webp"><img src="img/trip-autotag.jpg" alt="AutoMate Trip details showing Office to Home auto-tagged" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
-<h2 id="fuel"><span class="badge" style="--tone:var(--amber)"><svg class="ico" aria-hidden="true"><use href="#local-gas-station"/></svg></span>Fill-ups from your payments</h2>
-<p>You can add fuel and expense entries yourself, without vehicle Bluetooth. With <b>Read payment notifications</b> on, AutoMate reads payment notifications from your SMS, UPI and bank apps as they arrive, on the phone.</p>
+<h2 id="fuel"><span class="badge" style="--tone:var(--amber)"><svg class="ico" aria-hidden="true"><use href="#local-gas-station"/></svg></span>UPI &amp; bank fuel alerts (14 allowlisted apps)</h2>
+<p>With <b>Read payment notifications</b> enabled, AutoMate never requests SMS permission. It reads payment alerts strictly on-device from <b>14 allowlisted apps</b>: Google Pay, PhonePe, Paytm, BHIM, CRED, HDFC Bank, ICICI Bank, YONO SBI, Axis Bank, Kotak, IDFC FIRST, Google Messages, Samsung Messages, and Gmail (subject and preview only).</p>
 <ul>
-  <li>A payment to a fuel pump turns into a fill-up with the amount filled in; one tap to save.</li>
-  <li>When the payee's name doesn't say what it was, AutoMate looks at where the vehicle stopped. Your saved places and spots it has learned come first; a paid Google lookup is the last resort, and its answer is remembered.</li>
-  <li>Payments that aren't for the vehicle are skipped. Nothing counts as spend until you log it.</li>
-  <li>You choose what notifies you (fuel by default); everything else waits quietly under the bell.</li>
+  <li><b>One-tap fuel review &amp; pump rules:</b> Pump payments pre-fill amount, station, and last fuel price for 1-tap saving. Turn on <b>“Log fill-ups here by itself”</b> for a pump to auto-log future fill-ups there with an Undo notification.</li>
+  <li><b>Smart location matching:</b> When a UPI payee name is cryptic (e.g., an individual name), AutoMate matches your saved places and learned pump spots first, falling back to a coordinate-only Google Places check only when needed — never sending the amount, payee, or alert text.</li>
+  <li><b>7-day auto-purge:</b> Non-vehicle alerts are ignored, nothing counts as spend until logged, and unlogged raw alerts automatically purge after 7 days (configurable 1, 3, or 7 days).</li>
 </ul>
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/payment-notification.webp" type="image/webp"><img src="img/payment-notification.jpg" alt="A notification: ₹1,500 at Fictional Fuels, with Log as fuel" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fuel-form.webp" type="image/webp"><img src="img/fuel-form.jpg" alt="The fill-up form, filled in from the payment" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/to-review.webp" type="image/webp"><img src="img/to-review.jpg" alt="To review: a ₹1,500 fuel payment waiting, with Log as fuel" width="450" height="1000" loading="lazy"></picture></div></figure></div>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/payment-notification.webp" type="image/webp"><img src="img/payment-notification.jpg" alt="AutoMate payment alert notification with one-tap Log as fuel" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fuel-form.webp" type="image/webp"><img src="img/fuel-form.jpg" alt="AutoMate auto-captured PhonePe fill-up form with Log fill-ups here by itself toggle" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/to-review.webp" type="image/webp"><img src="img/to-review.jpg" alt="AutoMate Notifications panel with GPay and PhonePe fuel payments to review" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
-<h2 id="mileage"><span class="badge" style="--tone:var(--green)"><svg class="ico" aria-hidden="true"><use href="#speed"/></svg></span>Mileage you can trust</h2>
-<p>You enter the mileage you really get, for the city and the highway, not the brochure figure. AutoMate splits each trip into city and highway driving from its GPS speeds and scales fuel estimates for your exact vehicle type and fuel. Fill-ups never overwrite your figures; you can change them anytime in Settings → Mileage.</p>
+<h2 id="mileage"><span class="badge" style="--tone:var(--green)"><svg class="ico" aria-hidden="true"><use href="#speed"/></svg></span>Indian E20 + AC-on mileage &amp; physics</h2>
+<p>Instead of unrealistic ARAI brochure claims, AutoMate pre-fills Indian <b>E20 + AC-on</b> City and Highway baselines for 303 vehicle models. Each trip combines your two baselines with physics-calibrated GPS estimation — city/highway split, traffic crawl, stop-and-go acceleration, aerodynamic drag, and signal idling — while logged fill-ups appear separately as informational tank-to-tank trends. <b>Fill-ups never overwrite your City or Highway baseline figures</b>; edit them anytime in Settings → Mileage.</p>
 
 <div class="mileage-guide" data-mileage-guide>
   <div class="mg-part-head">
@@ -213,29 +215,28 @@
   </div>
 </div>
 
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/vehicle-mileage.webp" type="image/webp"><img src="img/vehicle-mileage.jpg" alt="Edit car: mileage 14 km/L in the city and 19 on the highway, used to price every trip" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/home.webp" type="image/webp"><img src="img/home.jpg" alt="Home: km this week, monthly spend, mileage, FASTag balance and the next service" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/mileage.webp" type="image/webp"><img src="img/mileage.jpg" alt="Mileage page: km/L over six months between your city and highway figures" width="450" height="1000" loading="lazy"></picture></div></figure></div>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/vehicle-mileage.webp" type="image/webp"><img src="img/vehicle-mileage.jpg" alt="AutoMate vehicle mileage editor for City and Highway km/L baselines" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/home.webp" type="image/webp"><img src="img/home.jpg" alt="AutoMate Home dashboard showing km this week, spend, mileage, FASTag balance, and next service" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/mileage.webp" type="image/webp"><img src="img/mileage.jpg" alt="AutoMate Mileage screen showing 6-month km/L trend, City vs. Highway mix, and Your figures" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
-<h2 id="fastag"><span class="badge" style="--tone:var(--violet)"><svg class="ico" aria-hidden="true"><use href="#toll"/></svg></span>FASTag</h2>
-<p>Toll and FASTag parking alerts are logged on their own, with the plaza and balance, and matched to the trip they happened on. When the balance runs low you get a heads-up. FASTag is for cars, so it's hidden for bikes and scooters.</p>
+<h2 id="fastag"><span class="badge" style="--tone:var(--violet)"><svg class="ico" aria-hidden="true"><use href="#toll"/></svg></span>FASTag tolls, alerts &amp; 1-tap UPI recharge</h2>
+<p>Cars-only automatic FASTag parsing works across <b>21 Indian banks and issuers</b> (ICICI, HDFC, SBI, Axis, Kotak, IDFC FIRST, Airtel, Paytm, IndusInd, Bank of Baroda, Equitas, IHMCL, IDBI, PNB, Federal, Yes Bank, Union Bank, Canara, J&amp;K Bank, Karur Vysya, and more). Tolls and FASTag parking link automatically to your trip with plaza map pins.</p>
+<p>Get <b>proactive low-balance warnings</b> (default ₹300, customizable) to avoid blacklisted tags or double-toll cash penalties at highway plazas, and launch a <b>1-tap UPI recharge handoff across 16 NETC handles</b> straight into your UPI app (AutoMate never handles payments itself; balance updates when the bank alert arrives).</p>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-tag.webp" type="image/webp"><img src="img/fastag-tag.jpg" alt="AutoMate FASTag dashboard with ₹715.50 balance, under ₹300 alert pill, and monthly toll spend" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-recharge.webp" type="image/webp"><img src="img/fastag-recharge.jpg" alt="AutoMate FASTag 1-tap NETC UPI recharge handoff sheet" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-toll.webp" type="image/webp"><img src="img/fastag-toll.jpg" alt="AutoMate Urse Toll Plaza entry linked to the Lonavala to Home trip" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
+<h2 id="garage"><span class="badge" style="--tone:var(--amber)"><svg class="ico" aria-hidden="true"><use href="#build"/></svg></span>Garage, Care &amp; Compliance</h2>
+<p>Log periodic, free, and major services plus <b>12 repair categories</b>, attach bills or job cards up to 20 pages (PDF/JPEG) with the built-in <b>ML Kit Document Scanner</b>, and track <b>Cover &amp; Compliance</b> (Insurance, PUC for ICE/CNG, Warranty, Roadside Assistance, AMC) alongside <b>22 powertrain-aware wear parts</b> (ICE, EV, CNG, scooter CVT belts, and bike chains). Set date reminders (9 AM alerts a week and a day before) and note target kilometres for reference.</p>
+<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/garage.webp" type="image/webp"><img src="img/garage.jpg" alt="AutoMate Garage History showing 2nd free service countdown and past work" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/garage-care.webp" type="image/webp"><img src="img/garage-care.jpg" alt="AutoMate Garage Care &amp; Compliance showing Insurance, PUC, Warranty, and Roadside assistance" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/service-reminder.webp" type="image/webp"><img src="img/service-reminder.jpg" alt="AutoMate service reminder with 9 AM notifications 1 week and 1 day before" width="450" height="1000" loading="lazy"></picture></div></figure></div>
 
-<p>Recharge from AutoMate by opening your UPI app. Review the recipient and amount before paying; the FASTag balance updates when a matching issuer alert arrives.</p>
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-tag.webp" type="image/webp"><img src="img/fastag-tag.jpg" alt="FASTag page: the tag with its ₹1,335 balance, monthly spend, and tolls and parking matched to trips" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-recharge.webp" type="image/webp"><img src="img/fastag-recharge.jpg" alt="Recharge FASTag: the UPI ID and ₹500, then Continue to UPI" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/fastag-toll.webp" type="image/webp"><img src="img/fastag-toll.jpg" alt="A ₹95 Urse toll, linked to the Lonavala → Home trip" width="450" height="1000" loading="lazy"></picture></div></figure></div>
-<h2 id="garage"><span class="badge" style="--tone:var(--amber)"><svg class="ico" aria-hidden="true"><use href="#build"/></svg></span>Garage and reminders</h2>
-<p>Log each service with its bill or job card (scan it with the camera). Set a reminder for the next service by date; AutoMate can notify you a week before, the day before and on the day. Overdue services turn red.</p>
-<div class="shot"><figure class="phone"><div class="scr"><picture><source srcset="img/garage.webp" type="image/webp"><img src="img/garage.jpg" alt="Garage: next service due in 12 days, ₹5,450 spent this year, and a service, an AC top-up and a wheel alignment in the history" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/log-service.webp" type="image/webp"><img src="img/log-service.jpg" alt="Log service: amount, workshop, odometer, and job card by scan, gallery or PDF" width="450" height="1000" loading="lazy"></picture></div></figure><figure class="phone"><div class="scr"><picture><source srcset="img/service-reminder.webp" type="image/webp"><img src="img/service-reminder.jpg" alt="Edit reminder: due 6 Dec, notify a week and a day before" width="450" height="1000" loading="lazy"></picture></div></figure></div>
-
-<h2 id="data"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#lock"/></svg></span>Your data</h2>
-<p>Everything stays on your phone; there's no account and no cloud. An optional app lock uses your fingerprint or face. To move phones, export one <code>.automate</code> file and restore it on the new phone. Details in <a href="privacy.html">Privacy</a>.</p>
+<h2 id="data"><span class="badge" style="--tone:var(--blue)"><svg class="ico" aria-hidden="true"><use href="#lock"/></svg></span>100% on-device privacy &amp; encrypted backups</h2>
+<p>Everything lives strictly on your phone — zero cloud servers, zero ad SDKs, and zero analytics trackers. To switch phones, export an <code>AES-256-GCM</code> password-encrypted <code>.automate</code> transfer archive and restore it on your new device. Full details in <a href="privacy.html">Privacy</a>.</p>
 
 </main>
 <footer class="foot">
   <a class="logo" href="./"><img src="img/logo.svg" alt="" width="32" height="32">AutoMate</a>
   <nav aria-label="Footer"><a href="how-it-works.html">How it works</a><a href="setup.html">Setup</a><a href="pricing.html">Pricing</a><a href="roadmap.html">Roadmap</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="delete-data.html">Delete your data</a><a href="terms.html">Terms</a><a href="mailto:hello@getautomate.in">hello@getautomate.in</a></nav>
   <p class="made">Made with <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg> in India <svg class="flag" viewBox="0 0 30 20" role="img" aria-label="Indian flag"><rect width="30" height="20" fill="#FFFFFF"/><rect width="30" height="6.67" fill="#FF671F"/><rect y="13.33" width="30" height="6.67" fill="#046A38"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#06038D" stroke-width=".7"/><circle cx="15" cy="10" r=".6" fill="#06038D"/></svg></p>
-  <p class="legal">© 2026 AutoMate · App icon based on <a href="https://fontawesome.com">Font Awesome</a> (CC BY 4.0) · Feature icons: Material Icons (Apache 2.0) · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  <p class="legal">© 2026 AutoMate · Feature icons: Material Icons (Apache 2.0) · Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </footer>
-<script src="site.js?v=634c3668693a" defer></script>
+<script src="site.js?v=5db2a29d5a77" defer></script>
 <script src="video.js?v=fd70b2db2d91" defer></script>
 </body>
 </html>

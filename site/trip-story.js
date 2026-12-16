@@ -68,10 +68,10 @@ function mapEvents(p){
   p=Math.round(p*1000)/1000;
   if(p<mapPreviousProgress-.001){notice.classList.remove('visible');clearTimeout(arrivalTimer);clearTimeout(mapNoticeTimer);}
   else if(p>=1&&mapPreviousProgress<1){
-    showNotice(1,'place','Destination reached','Home to Lakeside','saved');
+    showNotice(1,'place','Destination reached','Home to Lonavala','saved');
     arrivalTimer=setTimeout(()=>{if(mapPreviousProgress>=1)showNotice(1,'receipt-long','Trip logged','42 km · 48 min · ₹421 estimated','saved')},1200);
   }else if(p>=.7&&mapPreviousProgress<.7){showNotice(.7,'local-gas-station','₹2,000 · Fuel detected','AutoMate found a fuel payment · To review','fuel');}
-  else if(p>=.45&&mapPreviousProgress<.45){showNotice(.45,'toll','−₹85 · Toll detected','AutoMate linked this toll to your trip','toll');}
+  else if(p>=.45&&mapPreviousProgress<.45){showNotice(.45,'toll','−₹85 · Khalapur Toll','AutoMate linked this toll to your trip','toll');}
   mapPreviousProgress=p;placeDecorations();
 }
 function text(id,value){document.getElementById(id).textContent=value}

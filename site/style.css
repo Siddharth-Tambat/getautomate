@@ -132,13 +132,13 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
 .unit { min-width: 56px; text-align: center; background: var(--high); border-radius: var(--r-s); padding: 8px 6px 6px; }
 .unit b { display: block; font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .unit small { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
+.plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
 .price-card { border-radius: var(--r-m); padding: 24px; background: var(--surface); display: flex; flex-direction: column; }
 .price-card.best { box-shadow: inset 0 0 0 2px var(--blue); }
 .plan { font-size: 14px; font-weight: 600; color: var(--soft); margin: 0 0 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0 0 4px; }
-.price b { font-size: 44px; letter-spacing: -.02em; line-height: 1; }
-.price s { color: var(--muted); font-size: 20px; }
+.price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 0 4px; }
+.price b { font-size: 38px; letter-spacing: -.02em; line-height: 1; }
+.price s, .price del { color: var(--muted); font-size: 18px; text-decoration: line-through; }
 .price > span { color: var(--muted); font-size: 15px; }
 .price [hidden] { display: none; }
 .per { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
@@ -147,8 +147,10 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
 .ticks svg { flex: none; width: 18px; height: 18px; color: var(--green); margin-top: 3px; }
 .ticks .locked { color: var(--muted); }
 .ticks .locked svg { color: var(--muted); }
-.cta { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 999px; font-weight: 600; font-size: 15px; background: var(--high); color: var(--soft); }
+.cta { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 999px; font-weight: 600; font-size: 15px; background: var(--high); color: var(--soft); text-decoration: none; text-align: center; }
+.cta:hover { background: var(--outline); }
 .cta.pri { background: var(--blue); color: var(--bg); }
+.cta.pri:hover { background: color-mix(in srgb, var(--text) 8%, var(--blue)); }
 .fineprint { color: var(--muted); font-size: 13px; margin: 20px 0 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .offer-over [data-offer] { display: none !important; }
@@ -171,7 +173,7 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
 .cmp .note { color: var(--muted); font-size: 14px; }
 .cmp .sum td { font-weight: 700; font-size: 18px; }
 .cmp .sum small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
-.cmp .sum s { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+.cmp .sum s, .cmp .sum del { display: block; font-weight: 400; font-size: 13px; color: var(--muted); text-decoration: line-through; }
 .price-teaser .sub b { color: var(--text); font-weight: 600; }
 .price-teaser .side { align-items: flex-start; }
 .price-teaser + .get { margin-top: var(--gap); }
@@ -278,11 +280,11 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
   .nav .links a:not(.btn) { display: none; }
   .nav .links { gap: 12px; }
 }
-@media (max-width: 1000px) {
+@media (max-width: 1050px) {
   /* Two 240px phones don't fit half a row here: they share the column instead of spilling past the edge. */
   .band { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .pair .phone { width: calc(50% - 10px); max-width: 240px; }
-  .plans { grid-template-columns: 1fr; max-width: 560px; }
+  .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
   .hero h1 { font-size: 52px; }
@@ -358,6 +360,17 @@ body{color:var(--md-sys-color-on-surface)}
 .beta-sec .pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--green) 18%, transparent); color: var(--text); margin-bottom: 14px; }
 .beta-sec .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
 .beta-row { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); counter-reset: s; }
+.launch-grid { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
+.launch-grid li { padding: 18px; border-radius: var(--r-m); background: var(--bg); box-shadow: inset 0 0 0 1px var(--outline); display: flex; flex-direction: column; gap: 6px; }
+.launch-grid b { color: var(--text); font-size: 16px; }
+.launch-grid span { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.launch-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+@media (max-width: 1000px) { .launch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .launch-grid { grid-template-columns: 1fr; } }
+.why-sec .sub { margin-bottom: 24px; }
+.why-sec .cmp td.no { color: var(--muted); }
+.why-sec .cmp td.warn { color: var(--amber); font-weight: 500; }
+.why-sec .cmp td.good { color: var(--green); font-weight: 600; }
 .beta-row li { counter-increment: s; padding: 20px; border-radius: var(--r-m); background: var(--bg); box-shadow: inset 0 0 0 1px var(--outline); display: flex; flex-direction: column; gap: 6px; }
 .beta-row li::before { content: "Step " counter(s); font-size: 13px; color: var(--blue-text); font-weight: 600; }
 .beta-row b { color: var(--text); font-size: 17px; }
@@ -403,7 +416,7 @@ body{color:var(--md-sys-color-on-surface)}
 #get .beta-cta{min-height:56px;font-size:15px}
 #get .beta-cta img{width:26px;height:26px}
 @media(prefers-reduced-motion:reduce){.btn.beta-cta{transition:none}}
-@media(max-width:700px){.nav{gap:12px}.nav .links{gap:12px}.nav .logo{flex-shrink:0}}
+@media(max-width:700px){.nav{gap:10px}.nav .links{gap:8px}.nav .logo{flex-shrink:0}.nav .links .beta-cta{padding:0 12px;gap:7px;font-size:13px}}
 
 /* Option A: privacy-first trust strip and Built for India highlights. */
 .trust-bar{max-width:1200px;margin:0 auto;padding:24px var(--margin) 0}
