@@ -40,7 +40,7 @@
 </header>
 <main id="main" class="doc">
 <h1>Privacy policy</h1>
-<p class="lead">Your vehicle records and stats stay on your device. AutoMate has no sign-up, no account, and no servers of its own. Maps, location lookups, document scanning diagnostics, and purchases use Google services. The app uses Google Analytics for Firebase to count which screens and steps are used, never what is in your records. You can delete your local records anytime.</p>
+<p class="lead">Your vehicle records and stats stay on your device. AutoMate has no sign-up, no account, and no servers of its own. Maps, location lookups, document scanning diagnostics, and purchases use Google services. You can delete your local records anytime.</p>
 <p class="updated">Last updated 25 December 2026</p>
 
 <h2 id="who">Who we are</h2>
@@ -60,7 +60,6 @@
   <li><b>Purchases &amp; updates.</b> Buying AutoMate (Monthly, Annual, or Lifetime) goes through Google Play Billing, and optional app updates use Google Play’s in-app update API. Google handles payment details; AutoMate queries owned products and acknowledges purchases through Google Play. AutoMate never sees your card or bank details. As with any Play purchase, Google gives the developer an order record (order number, product, price, date, and country).</li>
   <li><b>Location and activity.</b> Trip recording uses Google Play services’ location and activity recognition on the phone.</li>
   <li><b>Document scanner.</b> Scanning a bill or job card uses Google’s ML Kit document scanner (up to 20 pages), which processes images on the phone; ML Kit may send Google technical diagnostics about the scanner.</li>
-  <li id="analytics"><b>App usage.</b> AutoMate uses Google Analytics for Firebase to learn which parts of the app work and where people get stuck. It is on by default. It sends which screens you open, welcome steps, that a trip was saved (with a range such as “6-10 trips so far”, never the trip), whether location and notification access are on, when a plan’s purchase sheet opens or a plan is bought, and whether a Fuelio import worked. Google adds an app-instance ID (a random ID for this installation), device model, Android and app version, language, session times, in-app purchase events (product and price), and a rough location (such as city) worked out from your IP address. It never sends routes, places, coordinates, amounts, payees, payment messages, vehicle numbers, names, photos, or documents. The advertising ID is not collected, and the data is not used for ads. Uninstalling the app or clearing its storage ends that ID.</li>
 </ul>
 <p>Google handles this data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. AutoMate has zero third-party ad SDKs and zero spam calls. All external requests use encrypted connections (HTTPS).</p>
 
@@ -84,7 +83,7 @@
     <tr><td>Notification access</td><td>Reading payment notifications strictly from 14 allowlisted apps on-device. Off until you allow it.</td></tr>
     <tr><td>Notifications</td><td>Trip in progress, trip saved, 9 AM service/Care reminders, FASTag low balance (&lt; ₹300), and payment alerts you choose.</td></tr>
     <tr><td>Run at startup, ignore battery optimisation</td><td>Keeping automatic trips and scheduled reminders working after a restart and in the background.</td></tr>
-    <tr><td>Internet</td><td>Maps, addresses, routes, coordinate-only place lookups, Google Play Billing/updates, and app usage (see above).</td></tr>
+    <tr><td>Internet</td><td>Maps, addresses, routes, coordinate-only place lookups, and Google Play Billing/updates (see above).</td></tr>
   </tbody>
 </table>
 
@@ -92,7 +91,7 @@
 <p>An exported <code>.automate</code> transfer archive holds everything AutoMate stores except unlogged payments waiting for review, and is encrypted with <code>AES-256-GCM</code> when you set a password. It goes only where you save or send it. Shared trip PNG cards and anything else you share go only where you choose.</p>
 
 <h2 id="retention">How long data is kept</h2>
-<p>Your records stay on your phone until you delete them, clear the app’s storage, or uninstall the app. Unlogged payment alerts auto-purge after 1, 3, or 7 days (7 days by default), and registration details after 30 days. Place answers from Google are refreshed after 30 days. App usage data is kept by Google Analytics for up to 14 months, then deleted; totals in reports may stay longer. See <a href="delete-data.html">Delete your data</a>.</p>
+<p>Your records stay on your phone until you delete them, clear the app’s storage, or uninstall the app. Unlogged payment alerts auto-purge after 1, 3, or 7 days (7 days by default), and registration details after 30 days. Place answers from Google are refreshed after 30 days. See <a href="delete-data.html">Delete your data</a>.</p>
 
 <h2 id="website">This website</h2>
 <p>getautomate.in is a plain static site hosted on GitHub Pages. We do not set cookies or run analytics. The optional app-overview and Trips-guide videos load YouTube’s privacy-enhanced player only after you choose to watch; until then, no YouTube connection is made. When the player loads, YouTube receives connection information such as your IP address and may use storage or show ads under its own policies. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a>. Closing the player unloads it. GitHub, as the host, may log visitors’ IP addresses for security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a>.</p>
