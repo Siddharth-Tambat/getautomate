@@ -27,7 +27,7 @@
 <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=029ecc641c07">
+<link rel="stylesheet" href="style.css?v=d5bf03b0950d">
 <link rel="stylesheet" href="video.css?v=45ad3bd97afd">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getautomate.in/"},{"@type":"ListItem","position":2,"name":"Setup guide","item":"https://getautomate.in/setup.html"}]}
@@ -45,7 +45,7 @@
 <main id="main" class="doc">
 <h1>Setup guide</h1>
 <p class="lead">Install AutoMate from Google Play, add your car, bike, or scooter, and start tracking trips, UPI fuel alerts, FASTag tolls, and garage care — stored 100% on your phone.</p>
-<ul class="toc"><li><a href="#install">Install &amp; welcome</a></li><li><a href="#vehicle">Add your vehicle</a></li><li><a href="#trips">Automatic trips</a></li><li><a href="#payments">Payment alerts</a></li><li><a href="#mileage">Mileage</a></li><li><a href="#reminders">Garage &amp; reminders</a></li><li><a href="#moving">New phone</a></li></ul>
+<ul class="toc"><li><a href="#install">Install &amp; welcome</a></li><li><a href="#vehicle">Add your vehicle</a></li><li><a href="#trips">Automatic trips</a></li><li><a href="#bikes">Bikes &amp; scooters</a></li><li><a href="#payments">Payment alerts</a></li><li><a href="#mileage">Mileage</a></li><li><a href="#reminders">Garage &amp; reminders</a></li><li><a href="#moving">New phone</a></li></ul>
 
 <h2 id="install">1. Install &amp; 4-step welcome</h2>
 <p>Download <a href="https://play.google.com/store/apps/details?id=in.getautomate.app" target="_blank" rel="noopener">AutoMate on Google Play</a> (Android 12 or newer, no account or extra hardware required). Free includes 1 active vehicle and your first 20 trips — trips 21+ continue recording safely and never get lost. On first open, a short 4-step welcome walks you through how AutoMate works and lets you grant only the permissions you want, with clear plain-English disclosures before Android prompts you.</p>
@@ -68,16 +68,79 @@
     <tr><td>Notifications</td><td>Shows the live trip notification (with an End button) and trip-saved summaries.</td></tr>
   </tbody>
 </table>
-<p>No Bluetooth on your bike or scooter? Tap <b>Start trip</b> manually from the Trips tab whenever you ride.</p>
+<p>On a bike or scooter? See <a href="#bikes">which models have Bluetooth, and what to do if yours doesn’t</a>.</p>
 
-<h2 id="payments">4. Payment notifications (optional)</h2>
+<h2 id="bikes">4. Bikes and scooters</h2>
+<p>Three ways to record your rides. Pick the one that fits your bike or scooter; all of them use your phone’s GPS, so there is no tracker to buy or fit.</p>
+<ol>
+  <li><a href="#bike-bluetooth"><b>Built-in Bluetooth</b></a>: rides start and end automatically.</li>
+  <li><a href="#bike-helmet"><b>Helmet intercom</b></a>: automatic too, on any bike or scooter.</li>
+  <li><a href="#bike-manual"><b>Start and stop yourself</b></a>: no Bluetooth needed.</li>
+</ol>
+
+<h3 id="bike-bluetooth">Built-in Bluetooth</h3>
+<ol>
+  <li>Switch the ignition on and pair the bike or scooter in your phone’s <b>Bluetooth settings</b>. AutoMate lists only devices your phone is already paired with.</li>
+  <li>In AutoMate, edit your vehicle, tap <b>Pick Bluetooth</b> and choose it.</li>
+  <li>Finish the <a href="#trips">automatic trips checklist</a>, then ride. The trip starts once you move.</li>
+</ol>
+<p>These bikes and scooters come with Bluetooth, on every trim or only on some:</p>
+<div class="faq">
+<details><summary>Petrol scooters</summary><ul>
+    <li><b>TVS (SmartXonnect):</b> Jupiter 110, Jupiter 125, Ntorq 125, Ntorq 150</li>
+    <li><b>Suzuki (Ride Connect):</b> Access 125, Burgman Street 125, Burgman Street EX, Avenis 125</li>
+    <li><b>Honda (TFT / RoadSync):</b> Activa 125, Dio 110, Dio 125</li>
+    <li><b>Hero (XTEC / connected):</b> Pleasure+ XTEC, Destini 125, Xoom 110, Xoom 125, Xoom 160</li>
+    <li><b>Yamaha (Y-Connect):</b> Aerox 155, RayZR 125 Fi Hybrid, RayZR Street Rally, Fascino 125 Fi Hybrid</li>
+  </ul></details>
+<details><summary>Petrol and CNG bikes</summary><ul>
+    <li><b>TVS (SmartXonnect):</b> Raider 125, Ronin, Apache RTR 160, RTR 160 4V, RTR 180, RTR 200 4V, RTR 310, RR 310, RTX 300</li>
+    <li><b>Bajaj (Ride Connect):</b> Pulsar N125, N160, N250, N250SS, NS125, NS160, NS200, NS400Z, RS200, updated Pulsar 125, 150 and 220F, Dominar 250 and 400, Freedom 125 CNG</li>
+    <li><b>Royal Enfield (Tripper Dash):</b> Himalayan 450, Guerrilla 450, Bear 650</li>
+    <li><b>Royal Enfield (Tripper pod, on some trims or as an accessory):</b> Classic 350, Meteor 350, Hunter 350, Goan Classic 350, Bullet 350, Scram 440, Classic 650, Super Meteor 650, Shotgun 650, Interceptor 650, Continental GT 650</li>
+    <li><b>Hero:</b> Splendor+ XTEC and XTEC 2.0, Super Splendor XTEC, Glamour XTEC, Glamour X 125, Xtreme 125R, 160R 4V and 250R, Xpulse 200 4V, Xpulse 210, Karizma XMR</li>
+    <li><b>Harley-Davidson:</b> X440, X440 T</li>
+    <li><b>Honda (RoadSync / TFT):</b> SP 125, SP 160, CB125 Hornet, Hornet 2.0, NX200, CB350, H’ness CB350, CB350RS, CB350C, CB500, NX500, Rebel 500</li>
+    <li><b>Yamaha (Y-Connect):</b> MT-15 V2, R15 V4, R15M, R2, R2M, FZ-S Fi, FZ Blue Flex, FZ-X, FZ-X Hybrid</li>
+    <li><b>Suzuki (Ride Connect):</b> Gixxer, Gixxer SF, Gixxer 250, Gixxer SF 250, V-Strom SX</li>
+    <li><b>KTM and Husqvarna:</b> 160 Duke (TFT), 200 Duke, 250 Duke, 390 Duke, 250 Adventure, 390 Adventure, RC 390, Svartpilen 401</li>
+    <li><b>Kawasaki (Rideology):</b> Ninja 500, Ninja 650, Z650, Z900, Versys 650, ZX-6R, ZX-10R</li>
+    <li><b>Triumph and Aprilia:</b> Tiger 900, Tiger 1200 and other My Triumph models, RS 457 and Tuono 457 with the MIA module</li>
+  </ul></details>
+<details><summary>Electric scooters and bikes</summary><ul>
+    <li><b>TVS:</b> iQube, Orbiter, TVS X</li>
+    <li><b>Ather:</b> 450S, 450X, 450 Apex, Rizta, Konarc</li>
+    <li><b>Bajaj:</b> Chetak (TecPac and connected trims), Chetak C25</li>
+    <li><b>Ola Electric:</b> S1 X, S1 Z, S1 Pro (Gen 2 and Gen 3)</li>
+    <li><b>Hero Vida:</b> V2, VX2</li>
+    <li><b>Honda, Suzuki and Yamaha:</b> Activa e:, e-Access, Aerox E</li>
+    <li><b>Royal Enfield:</b> Flying Flea C6</li>
+  </ul></details>
+</div>
+<div class="box wash">
+  <p><b>Check your trim first.</b> Many models have Bluetooth only on mid or top trims, and we haven’t tested every model here ourselves. Some makers let the console connect only to their own app. If yours won’t pair or doesn’t start a trip, use a helmet intercom or start trips yourself.</p>
+</div>
+
+<h3 id="bike-helmet">Helmet intercom or headset</h3>
+<p>No Bluetooth on your ride, such as a Triumph Speed 400, a Royal Enfield without the Tripper pod, or an older commuter? Use a Bluetooth helmet intercom (BluArmor, Sena, Cardo, EJEAS and others) or riding earphones instead.</p>
+<ol>
+  <li>Pair the intercom in your phone’s Bluetooth settings.</li>
+  <li>Edit your bike or scooter in AutoMate, tap <b>Pick Bluetooth</b> and choose the intercom.</li>
+  <li>Switch it on before you ride. The trip starts once it’s connected and you’re moving.</li>
+</ol>
+<p>One device links to one vehicle. Choose something you use only while riding: earphones you also wear on the bus can start a trip there.</p>
+
+<h3 id="bike-manual">Start and stop yourself</h3>
+<p>Tap <b>Start trip</b> on the Trips tab when you set off and <b>End trip</b> when you arrive. You get the same route, distance and fuel estimate. Fuel, expenses and Garage work without Bluetooth too.</p>
+
+<h2 id="payments">5. Payment notifications (optional)</h2>
 <p>Switch on <b>Read payment notifications</b> in Settings or FASTag Setup. AutoMate shows its prominent disclosure first, then opens Android’s <i>Notification access</i> screen where you enable <b>AutoMate</b>. AutoMate has <b>zero SMS permissions</b> and reads notifications strictly from <b>14 allowlisted apps</b> (Google Pay, PhonePe, Paytm, BHIM, CRED, HDFC Bank, ICICI Bank, YONO SBI, Axis Bank, Kotak, IDFC FIRST, Google/Samsung Messages, and Gmail previews).</p>
 <p>From then on, cars-only FASTag tolls, parking, and recharges across <b>21 Indian banks/issuers</b> log automatically, low-balance alerts warn below ₹300 (customizable), and 1-tap UPI recharges hand off across <b>16 NETC handles</b> straight into your UPI app. Fuel and other vehicle payments wait in <b>Notifications (To review)</b> for one-tap saving — or enable <b>“Log fill-ups here by itself”</b> for a usual pump. Unlogged raw alerts auto-purge in 7 days (configurable 1, 3, or 7 days).</p>
 
-<h2 id="mileage">5. Your mileage baselines</h2>
+<h2 id="mileage">6. Your mileage baselines</h2>
 <p>AutoMate pre-fills Indian <b>E20 + AC-on</b> City and Highway km/L baselines for your model, and you can adjust them anytime under Settings → <b>Mileage</b>. Each trip uses your two baseline figures combined with speed, traffic crawl, stop-and-go, and aerodynamic physics to estimate fuel. <b>Fill-ups never overwrite your City or Highway baseline figures</b> — logged fill-ups appear separately as informational tank-to-tank trends.</p>
 
-<h2 id="reminders">6. Garage, Care &amp; Compliance reminders</h2>
+<h2 id="reminders">7. Garage, Care &amp; Compliance reminders</h2>
 <p>In the Garage tab, log periodic, free, or major services (and 12 repair categories) or scan bills up to 20 pages with the built-in ML Kit Document Scanner. Open the <b>Care</b> tab to track <b>Insurance, PUC (ICE/CNG), Warranty, Roadside Assistance, and AMC</b> plus <b>22 powertrain-aware wear parts</b>. Set date reminders (9 AM alerts a week and a day before) and note target kilometres for reference.</p>
 
 <h2 id="moving">Moving to a new phone</h2>

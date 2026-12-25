@@ -19,7 +19,7 @@ Key facts:
 - [Home](https://getautomate.in/): overview, interactive trip story, features, screenshots, comparison, pricing, and Google Play link
 - [Pricing](https://getautomate.in/pricing.html): Free, Monthly (₹69/mo), Annual (₹399/yr), and Lifetime (₹799 launch / ₹999 regular) plans and comparison table
 - [How it works](https://getautomate.in/how-it-works.html): BT/BLE trips, places and tags, 14-app UPI fuel alerts, E20+AC mileage physics, 21 FASTag issuers, Garage & Care, and on-device privacy
-- [Setup guide](https://getautomate.in/setup.html): Google Play install, 4-step welcome, vehicle setup, automatic trips, payment alerts, mileage baselines, reminders, and `.automate` transfer
+- [Setup guide](https://getautomate.in/setup.html): Google Play install, 4-step welcome, vehicle setup, automatic trips, bikes and scooters with built-in Bluetooth (https://getautomate.in/setup.html#bikes; helmet intercom or manual start otherwise), payment alerts, mileage baselines, reminders, and `.automate` transfer
 - [FAQ](https://getautomate.in/faq.html): answers on trips, fuel, FASTag, mileage, pricing, privacy, bikes/scooters, and moving phones
 
 ## Policies

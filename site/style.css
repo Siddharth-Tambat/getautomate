@@ -274,6 +274,7 @@ h2 { font-size: 40px; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.15
 .faq summary::after { content: "+"; color: var(--muted); }
 .faq details[open] summary::after { content: "−"; }
 .faq details > :not(summary) { margin: 0; padding: 0 20px 16px; }
+.faq details > ul:not(summary) { padding-left: 40px; }
 
 /* Switch before the full header can collide with the wordmark. */
 @media (max-width: 1120px) {
